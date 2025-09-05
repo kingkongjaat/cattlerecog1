@@ -1,0 +1,7 @@
+{
+  "name": "AR Animal Breed Identifier",
+  "description": "An AI-powered web application that uses your device's camera to identify animal breeds in real-time, overlaying the information in an augmented reality-style interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
